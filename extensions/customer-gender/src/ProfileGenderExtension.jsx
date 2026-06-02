@@ -13,7 +13,12 @@ export default async () => {
 };
 // [END setup-targets.extension]
 
-const GENDER_OPTIONS = ['male', 'female', 'other', 'prefer_not_to_say'];
+const GENDER_OPTIONS = Object.freeze([
+  'male',
+  'female',
+  'other',
+  'prefer_not_to_say',
+]);
 
 const CUSTOMER_ACCOUNT_GRAPHQL_URL =
   'shopify:customer-account/api/2025-10/graphql.json';
