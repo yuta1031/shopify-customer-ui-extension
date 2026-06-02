@@ -22,6 +22,9 @@ const MONTH_OPTIONS = Array.from({length: 12}, (_, i) =>
   String(i + 1).padStart(2, '0')
 );
 
+const CUSTOMER_ACCOUNT_GRAPHQL_URL =
+  'shopify:customer-account/api/2025-10/graphql.json';
+
 function daysInMonth(year, month) {
   if (!year || !month) return 31;
   return new Date(Number(year), Number(month), 0).getDate();
@@ -215,7 +218,7 @@ function parseBirthMonth(birthday) {
 // [START build-extension.get-value]
 async function getCustomerBirthday() {
   const response = await fetch(
-    'shopify:customer-account/api/2025-10/graphql.json',
+    CUSTOMER_ACCOUNT_GRAPHQL_URL,
     {
       method: 'POST',
       headers: {
@@ -251,7 +254,7 @@ async function getCustomerBirthday() {
 async function setCustomerBirthday(customerId, birthday) {
   const birthMonth = parseBirthMonth(birthday);
   const response = await fetch(
-    'shopify:customer-account/api/2025-10/graphql.json',
+    CUSTOMER_ACCOUNT_GRAPHQL_URL,
     {
       method: 'POST',
       headers: {
