@@ -15,6 +15,9 @@ export default async () => {
 
 const GENDER_OPTIONS = ['male', 'female', 'other', 'prefer_not_to_say'];
 
+const CUSTOMER_ACCOUNT_GRAPHQL_URL =
+  'shopify:customer-account/api/2025-10/graphql.json';
+
 function ProfileGenderExtension(props) {
   const {i18n} = shopify;
   const modalRef = useRef();
@@ -128,7 +131,7 @@ function ProfileGenderExtension(props) {
 // [START build-extension.get-value]
 async function getCustomerGender() {
   const response = await fetch(
-    'shopify:customer-account/api/2025-10/graphql.json',
+    CUSTOMER_ACCOUNT_GRAPHQL_URL,
     {
       method: 'POST',
       headers: {
@@ -163,7 +166,7 @@ async function getCustomerGender() {
 // [START write-metafield.mutation]
 async function setCustomerGender(customerId, gender) {
   const response = await fetch(
-    'shopify:customer-account/api/2025-10/graphql.json',
+    CUSTOMER_ACCOUNT_GRAPHQL_URL,
     {
       method: 'POST',
       headers: {
