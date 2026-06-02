@@ -1,0 +1,18 @@
+{
+  "birthdayCard": {
+    "heading": "Anniversaire",
+    "birthday": {
+      "label": "Date de naissance",
+      "year": "Année",
+      "month": "Mois",
+      "day": "Jour",
+      "placeholder": "--"
+    },
+    "missingWarning": "Votre date de naissance n'a pas été saisie.",
+    "inputNow": "Saisir maintenant",
+    "edit": "Modifier",
+    "modalHeading": "Modifier la date de naissance",
+    "save": "Sauvegarder",
+    "cancel": "Annuler"
+  }
+}

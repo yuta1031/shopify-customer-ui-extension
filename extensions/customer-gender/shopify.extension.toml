@@ -1,0 +1,13 @@
+api_version = "2025-10"
+uid = "5d62e53f-189a-3bfd-ecce-f225d934d354274da360"
+
+[[extensions]]
+name = "customer-gender"
+handle = "customer-gender"
+type = "ui_extension"
+
+# [START setup-targets.config]
+[[extensions.targeting]]
+module = "./src/ProfileGenderExtension.jsx"
+target = "customer-account.profile.block.render"
+# [END setup-targets.config]

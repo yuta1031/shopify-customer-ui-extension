@@ -1,0 +1,13 @@
+api_version = "2025-10"
+
+[[extensions]]
+name = "customer-birthday"
+handle = "customer-birthday"
+uid = "e0260bd4-f328-fedf-994f-bfeb7e42f14a9089f017"
+type = "ui_extension"
+
+# [START setup-targets.config]
+[[extensions.targeting]]
+module = "./src/ProfileBirthdayExtension.jsx"
+target = "customer-account.profile.block.render"
+# [END setup-targets.config]

@@ -1,0 +1,18 @@
+{
+  "birthdayCard": {
+    "heading": "Birthday",
+    "birthday": {
+      "label": "Date of birth",
+      "year": "Year",
+      "month": "Month",
+      "day": "Day",
+      "placeholder": "--"
+    },
+    "missingWarning": "Your date of birth has not been entered.",
+    "inputNow": "Enter now",
+    "edit": "Edit",
+    "modalHeading": "Edit birthday",
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}

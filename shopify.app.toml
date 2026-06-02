@@ -1,0 +1,79 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "922d1329cb97f3e30c65516f1cdfe301"
+name = "customer-ui-extension-test"
+application_url = "https://example.com"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+include_config_on_deploy = true
+
+[webhooks]
+api_version = "2026-07"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/scopes_update" ]
+  uri = "/webhooks/app/scopes_update"
+
+  [[webhooks.subscriptions]]
+  topics = [ "app/uninstalled" ]
+  uri = "/webhooks/app/uninstalled"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_customers,customer_write_customers,write_products"
+
+[auth]
+redirect_urls = [ "https://example.com/api/auth" ]
+
+[product.metafields.app.demo_info]
+type = "single_line_text_field"
+name = "Demo Source Info"
+description = "Tracks products created by the Shopify app template for development"
+
+[product.metafields.app.demo_info.access]
+admin = "merchant_read_write"
+
+[metaobjects.app.example]
+name = "Example"
+description = "An example metaobject definition created by this template"
+
+  [metaobjects.app.example.access]
+  admin = "merchant_read_write"
+
+[metaobjects.app.example.fields.title]
+name = "Title"
+type = "single_line_text_field"
+required = true
+
+[metaobjects.app.example.fields.description]
+name = "Description"
+type = "multi_line_text_field"
+
+[customer.metafields.custom.birthday]
+type = "date"
+name = "Birthday"
+description = "The customer's date of birth"
+
+[customer.metafields.custom.birthday.access]
+customer_account = "read_write"
+admin = "merchant_read"
+
+[customer.metafields.custom.birth_month]
+type = "single_line_text_field"
+name = "Birth month"
+description = "The customer's birth month (MM), derived from birthday"
+
+[customer.metafields.custom.birth_month.access]
+customer_account = "read_write"
+admin = "merchant_read"
+
+[customer.metafields.custom.gender]
+type = "single_line_text_field"
+name = "Gender"
+description = "The customer's gender"
+
+[customer.metafields.custom.gender.access]
+customer_account = "read_write"
+admin = "merchant_read"

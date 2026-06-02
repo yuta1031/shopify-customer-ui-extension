@@ -1,0 +1,21 @@
+{
+  "genderCard": {
+    "heading": "Genre",
+    "gender": {
+      "label": "Genre",
+      "placeholder": "Sélectionner le genre",
+      "options": {
+        "male": "Homme",
+        "female": "Femme",
+        "other": "Autre",
+        "prefer_not_to_say": "Préfère ne pas répondre"
+      }
+    },
+    "missingWarning": "Votre genre n'a pas été sélectionné.",
+    "inputNow": "Sélectionner maintenant",
+    "edit": "Modifier",
+    "modalHeading": "Modifier le genre",
+    "save": "Sauvegarder",
+    "cancel": "Annuler"
+  }
+}
