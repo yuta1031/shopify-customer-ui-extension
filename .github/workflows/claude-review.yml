@@ -14,6 +14,9 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
+      issues: read # または write
+      id-token: write # トークン認証に必須
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
