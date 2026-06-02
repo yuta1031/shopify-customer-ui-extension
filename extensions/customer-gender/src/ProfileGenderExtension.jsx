@@ -13,7 +13,12 @@ export default async () => {
 };
 // [END setup-targets.extension]
 
-const GENDER_OPTIONS = ['male', 'female', 'other', 'prefer_not_to_say'];
+const GENDER_OPTIONS = Object.freeze([
+  'male',
+  'female',
+  'other',
+  'prefer_not_to_say',
+]);
 
 function ProfileGenderExtension(props) {
   const {i18n} = shopify;
